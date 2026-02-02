@@ -89,7 +89,7 @@ const Auth = () => {
               <Input
                 id="username"
                 type="text"
-                placeholder="admin"
+                placeholder="Enter Username"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 required
